@@ -1,13 +1,86 @@
 body {
-    background-color: rgb(175, 172, 172);
+    background-color: #1E293B;
+    color: white;
 }
-.links {
-    text-align: right;
+
+header {
+    position: relative;
+}
+nav {
+    position: absolute;
+    right: 50px;
+    top: 0;
     word-spacing: 50px;
-    text-decoration: overline underline;
-    color: black;
 }
-h1 {
+
+nav a {
+    text-decoration: overline underline;
+    color: rgb(0, 255, 255);
+}
+
+nav a:hover {
+    color: rgb(16, 185, 129);
+}
+
+h1, h2 {
     text-align: left;
-    color: gold;
+    color: rgb(0, 255, 255);
+}
+#skills > h1 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.skills-titels {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+    /* 1. Alle rijen met skill-titels */
+.programmeer-skills-container,
+.databeheer-skills-container,
+.netwerkbeheer-skills-container,
+.computerbeheer-skills-container,
+.office-tools-skills-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    color: rgb(16, 185, 129);
+    margin-top: 50px;
+
+    /* Alle losse titels binnen die containers krijgen exact gelijke breedte */
+    h3{
+        flex: 1;
+        margin: 0 0 10px 0;
+    }
+}
+
+    /* 2. Alle rijen met voortgangsbalken (exact dezelfde uitlijning als de titels erboven) */
+.programmeer-skills-voortgangsbalk-container,
+.databeheer-skills-voortgangsbalk-container,
+.netwerkbeheer-skills-voortgangsbalk-container,
+.computerbeheer-skills-voortgangsbalk-container,
+.office-tools-skills-voortgangsbalk-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 100px;
+
+    /* Elke balk of tekst onder een titel krijgt exact dezelfde breedte (flex: 1) */
+    #skills > div, > p{
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+    }
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    color: rgb(0, 255, 255);
 }
