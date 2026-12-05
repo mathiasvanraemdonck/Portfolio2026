@@ -1,26 +1,49 @@
+html {
+    scroll-padding-top: 125px;
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: #1E293B;
     color: white;
+    margin: 0;
+    padding-top: 125px;
 }
 
 header {
-    position: relative;
-}
-nav {
-    position: absolute;
-    right: 50px;
+    position: fixed;
     top: 0;
-    word-spacing: 50px;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px; 
+    background-color: #161E2C;
 }
 
-nav a {
-    text-decoration: overline underline;
-    color: rgb(0, 255, 255);
+header h1 {
+  margin: 0;
+  height: 75px;
+  line-height: 75px;
 }
 
-nav a:hover {
-    color: rgb(16, 185, 129);
+nav {
+  display: flex;
+  gap: 25px;
+  padding: 0 25px 0 0;
+    
+    a {
+        text-decoration: none;
+        color: rgb(0, 255, 255);
+    }
+    
+    a:hover {
+        color: rgb(16, 185, 129);
+    }
 }
+
 
 h1, h2 {
     text-align: left;
